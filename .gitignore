@@ -3,6 +3,12 @@
 appreact/
 zip/
 
+# Ignore local virtualenvs inside project dirs (example: djangoAgroConnect-main/myworld)
+**/myworld/
+
+# Ignore zip archives
+*.zip
+
 # Python / Django
 __pycache__/
 *.py[cod]
